@@ -1,1 +1,3 @@
-This page contains a list of examples, which illustrate how to use Electrolyte.
+There is a separate repo containing Electrolyte usage examples.
+
+https://github.com/bosgood/electrolyte-examples
